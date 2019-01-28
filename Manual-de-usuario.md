@@ -7,4 +7,4 @@ El juego termina cuando derrotas a 35 zombies... ¿Olvidé decir que cada vez so
 
 _Buena suerte soldado_
 
-<a href="https://ibb.co/R63g5wV"><img src="https://i.ibb.co/FY5hPTj/ejemplo2.png" alt="ejemplo2" border="0"></a>
+<a href="https://ibb.co/vXwbz7y"><img src="https://i.ibb.co/tLmSC7j/ejemplo2.png" alt="ejemplo2" border="0"></a>
