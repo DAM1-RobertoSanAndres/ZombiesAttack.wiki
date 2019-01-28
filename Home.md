@@ -9,6 +9,6 @@ Este es un ejercicio de practica Java, donde he realizado un minijuego de zombie
 
 # **Contenidos de la Wiki:**
 
-* [Manual de instalacion](https://github.com/DAM1-RobertoSanAndres/PracticaBuscaminas-BASE18-19/wiki/Manual-de-Instalacion)
-* [Manual de usuario](https://github.com/DAM1-RobertoSanAndres/PracticaBuscaminas-BASE18-19/wiki/Manual-de-usuario)
+* [Manual de instalacion](https://github.com/DAM1-RobertoSanAndres/ZombiesAttack/wiki/Manual-de-Instalacion)
+* [Manual de usuario](https://github.com/DAM1-RobertoSanAndres/ZombiesAttack/wiki/Manual-de-usuario)
 * [Página web del autor](https://github.com/DAM1-RobertoSanAndres/PracticaBuscaminas-BASE18-19/wiki/Pagina-web-del-autor)
